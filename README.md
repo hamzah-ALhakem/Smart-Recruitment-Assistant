@@ -1,7 +1,8 @@
 # Smart Recruitment Assistant
 
 ## Project Overview
-An AI-powered recruitment screening system that predicts whether a candidate should advance to the next stage of the hiring process, using Machine Learning classification models.
+A machine learning classification project that predicts whether a candidate is interested in changing jobs, using a public HR dataset.
+
 
 ## Project Structure
 ```
@@ -25,4 +26,3 @@ final_project/
 ## Technologies Used
 - Python, NumPy, Pandas, Matplotlib, Seaborn, Scikit-Learn
 - Development Environment: Jupyter Notebook
-"# Smart-Recruitment-Assistant" 
